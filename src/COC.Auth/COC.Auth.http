@@ -1,0 +1,6 @@
+@COC.Auth_HostAddress = http://localhost:5090
+
+GET {{COC.Auth_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
